@@ -4,8 +4,8 @@
   "main": "backend/server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon backend/server.js",
-    "dev": "set NODE_ENV=development && nodemon backend/server.js",
+    "start": "node init && nodemon backend/server.js",
+    "dev": "node init && set NODE_ENV=development && nodemon backend/server.js",
     "prod": "set NODE_ENV=production && nodemon backend/server.js",
     "seeder": "node backend/utils/seeder.js"
   },
